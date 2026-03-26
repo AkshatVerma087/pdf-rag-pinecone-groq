@@ -1,0 +1,17 @@
+RAG --> Retieval Augemented Generation
+Giving context with ps to llm
+
+
+Hallucination --> Giving wrong answer which is out of the context of the question
+
+vector db + LLM = RAG
+
+
+
+PHASE 1    --------> Load the data 
+PHASE 2    --------> Convert the data into small chunks
+PHASE 3    --------> Convert the chunks into vectors you can use LLM to do it 
+PHASE 4    --------> Store the vectors in vector database
+
+
+Langchain --> Provide pre built functions that made these tasks easy
